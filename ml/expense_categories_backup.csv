@@ -1,0 +1,50 @@
+
+description,category
+swiggy food order,FOOD
+zomato restaurant order,FOOD
+pizza and burger,FOOD
+grocery store purchase,FOOD
+coffee shop payment,FOOD
+lunch at restaurant,FOOD
+dinner food delivery,FOOD
+snacks and beverages,FOOD
+uber cab ride,TRANSPORT
+ola taxi payment,TRANSPORT
+petrol filling,TRANSPORT
+bus ticket,TRANSPORT
+train ticket booking,TRANSPORT
+metro card recharge,TRANSPORT
+auto rickshaw fare,TRANSPORT
+bike service payment,TRANSPORT
+electricity bill payment,BILLS
+water bill payment,BILLS
+internet broadband bill,BILLS
+mobile recharge,BILLS
+gas cylinder booking,BILLS
+wifi monthly payment,BILLS
+telephone bill payment,BILLS
+house maintenance bill,BILLS
+amazon shopping,SHOPPING
+clothing purchase,SHOPPING
+shoes online purchase,SHOPPING
+electronics purchase,SHOPPING
+shopping mall payment,SHOPPING
+new backpack purchase,SHOPPING
+watch purchase,SHOPPING
+online product order,SHOPPING
+college tuition fees,EDUCATION
+university semester fees,EDUCATION
+online course payment,EDUCATION
+textbook purchase,EDUCATION
+exam registration fees,EDUCATION
+college stationery,EDUCATION
+coding course subscription,EDUCATION
+educational workshop fees,EDUCATION
+hospital consultation,HEALTH
+doctor appointment,HEALTH
+medical pharmacy purchase,HEALTH
+medicine bill,HEALTH
+health checkup payment,HEALTH
+dental treatment,HEALTH
+blood test payment,HEALTH
+medical insurance payment,HEALTH

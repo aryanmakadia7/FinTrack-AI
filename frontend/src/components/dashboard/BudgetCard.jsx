@@ -3,13 +3,16 @@ import { Trash2, Wallet } from "lucide-react";
 
 function BudgetCard({ budget, progress, onDelete }) {
     const limit = Number(budget.monthly_limit || 0);
-    const spent = Number(progress?.spent || 0);
+
+    // Match the exact field names returned by the backend.
+    const spent = Number(progress?.amount_spent ?? 0);
     const remaining = Number(
-        progress?.remaining ?? Math.max(limit - spent, 0)
+        progress?.remaining_amount ?? limit - spent
     );
 
     const percentage = Number(
-        progress?.percentage ?? (limit > 0 ? (spent / limit) * 100 : 0)
+        progress?.percentage_used ??
+        (limit > 0 ? (spent / limit) * 100 : 0)
     );
 
     const safePercentage = Math.max(0, Math.min(percentage, 100));

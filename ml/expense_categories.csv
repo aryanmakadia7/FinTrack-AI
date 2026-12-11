@@ -8,6 +8,18 @@ coffee shop payment,FOOD
 lunch at restaurant,FOOD
 dinner food delivery,FOOD
 snacks and beverages,FOOD
+canteen lunch,FOOD
+college canteen food,FOOD
+burger meal payment,FOOD
+restaurant food bill,FOOD
+breakfast at cafe,FOOD
+dominos pizza order,FOOD
+mcdonalds food order,FOOD
+food delivery payment,FOOD
+bakery purchase,FOOD
+tea and snacks,FOOD
+vegetable and fruit purchase,FOOD
+dining at hotel,FOOD
 uber cab ride,TRANSPORT
 ola taxi payment,TRANSPORT
 petrol filling,TRANSPORT
@@ -16,6 +28,16 @@ train ticket booking,TRANSPORT
 metro card recharge,TRANSPORT
 auto rickshaw fare,TRANSPORT
 bike service payment,TRANSPORT
+cab booking payment,TRANSPORT
+fuel station payment,TRANSPORT
+car parking charges,TRANSPORT
+highway toll payment,TRANSPORT
+flight ticket booking,TRANSPORT
+railway reservation,TRANSPORT
+local bus fare,TRANSPORT
+vehicle repair charges,TRANSPORT
+scooter petrol expense,TRANSPORT
+car wash payment,TRANSPORT
 electricity bill payment,BILLS
 water bill payment,BILLS
 internet broadband bill,BILLS
@@ -24,6 +46,14 @@ gas cylinder booking,BILLS
 wifi monthly payment,BILLS
 telephone bill payment,BILLS
 house maintenance bill,BILLS
+electricity monthly charges,BILLS
+water supply charges,BILLS
+internet recharge payment,BILLS
+mobile phone bill,BILLS
+gas bill payment,BILLS
+apartment maintenance charges,BILLS
+broadband monthly subscription,BILLS
+utility bill payment,BILLS
 amazon shopping,SHOPPING
 clothing purchase,SHOPPING
 shoes online purchase,SHOPPING
@@ -32,6 +62,16 @@ shopping mall payment,SHOPPING
 new backpack purchase,SHOPPING
 watch purchase,SHOPPING
 online product order,SHOPPING
+t shirt purchase,SHOPPING
+jeans shopping,SHOPPING
+headphones purchase,SHOPPING
+mobile phone purchase,SHOPPING
+laptop accessories purchase,SHOPPING
+fashion store payment,SHOPPING
+household items purchase,SHOPPING
+online shopping payment,SHOPPING
+gift item purchase,SHOPPING
+sports equipment purchase,SHOPPING
 college tuition fees,EDUCATION
 university semester fees,EDUCATION
 online course payment,EDUCATION
@@ -40,6 +80,15 @@ exam registration fees,EDUCATION
 college stationery,EDUCATION
 coding course subscription,EDUCATION
 educational workshop fees,EDUCATION
+school fees payment,EDUCATION
+college admission fees,EDUCATION
+programming course payment,EDUCATION
+online learning subscription,EDUCATION
+study material purchase,EDUCATION
+library membership fees,EDUCATION
+exam application payment,EDUCATION
+university registration fees,EDUCATION
+academic book purchase,EDUCATION
 hospital consultation,HEALTH
 doctor appointment,HEALTH
 medical pharmacy purchase,HEALTH
@@ -48,3 +97,12 @@ health checkup payment,HEALTH
 dental treatment,HEALTH
 blood test payment,HEALTH
 medical insurance payment,HEALTH
+clinic consultation fees,HEALTH
+chemist shop purchase,HEALTH
+prescription medicine purchase,HEALTH
+hospital treatment payment,HEALTH
+eye checkup appointment,HEALTH
+dental clinic payment,HEALTH
+medical test charges,HEALTH
+health screening payment,HEALTH
+doctor consultation charges,HEALTH

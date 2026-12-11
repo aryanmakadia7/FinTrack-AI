@@ -36,10 +36,16 @@ function CategoryPrediction() {
         }
     };
 
+    const confidence = Number(result?.confidence_percentage);
+    const hasConfidence = Number.isFinite(confidence);
+
     return (
         <div className="ml-feature-card">
             <h3>AI Expense Category Prediction</h3>
-            <p>Enter a transaction description to predict its category.</p>
+
+            <p>
+                Enter a transaction description to predict its category.
+            </p>
 
             <form onSubmit={handleSubmit}>
                 <input
@@ -55,16 +61,42 @@ function CategoryPrediction() {
                 </button>
             </form>
 
-            {error && <p className="error-message">{error}</p>}
+            {error && (
+                <p className="error-message">{error}</p>
+            )}
 
             {result && (
                 <div className="ml-result">
                     <strong>Predicted Category:</strong>
-                    <p>
+
+                    <h3>
                         {result.predicted_category ||
                             result.category ||
                             "Prediction received"}
-                    </p>
+                    </h3>
+
+                    {hasConfidence && (
+                        <div>
+                            <strong>Model Confidence:</strong>
+
+                            <p>{confidence.toFixed(2)}%</p>
+                        </div>
+                    )}
+
+                    {result.needs_user_confirmation && (
+                        <p className="error-message">
+                            Please verify this category before saving
+                            your transaction. The model is not sufficiently
+                            confident in this prediction.
+                        </p>
+                    )}
+
+                    {!result.needs_user_confirmation && (
+                        <p>
+                            The model is sufficiently confident in
+                            this prediction.
+                        </p>
+                    )}
                 </div>
             )}
         </div>

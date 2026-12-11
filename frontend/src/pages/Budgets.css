@@ -257,3 +257,56 @@
         gap: 16px;
     }
 }
+
+/* Budget form action buttons */
+.budget-form .form-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 18px;
+    margin-top: 28px;
+    padding-top: 12px;
+}
+
+.budget-form .form-actions button {
+    min-width: 145px;
+    min-height: 46px;
+    padding: 12px 22px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.budget-form .form-actions button[type="submit"] {
+    background: #4169e1;
+    color: #ffffff;
+    border: 1px solid #4169e1;
+}
+
+.budget-form .form-actions button[type="submit"]:hover {
+    background: #3155c5;
+}
+
+.budget-form .form-actions button[type="button"] {
+    background: var(--surface-secondary);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+}
+
+.budget-form .form-actions button[type="button"]:hover {
+    background: var(--border-color);
+}
+
+@media (max-width: 480px) {
+    .budget-form .form-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .budget-form .form-actions button {
+        width: 100%;
+    }
+}
