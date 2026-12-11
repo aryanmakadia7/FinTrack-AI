@@ -1,0 +1,212 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ------------------------------
+   LIGHT THEME (DEFAULT)
+------------------------------ */
+
+:root {
+    font-family: 'Inter', sans-serif;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+
+    color-scheme: light;
+
+    --app-bg: #f5f7fb;
+    --surface: #ffffff;
+    --surface-secondary: #f8faff;
+    --text-primary: #172033;
+    --text-secondary: #69758a;
+    --text-muted: #929bad;
+    --border-color: #e8ebf1;
+    --hover-bg: #f3f6fc;
+    --primary: #4169e1;
+    --primary-soft: #edf2ff;
+    --input-bg: #ffffff;
+    --shadow: 0 4px 18px rgba(20, 35, 70, 0.06);
+
+    color: var(--text-primary);
+    background: var(--app-bg);
+}
+
+/* ------------------------------
+   DARK THEME
+------------------------------ */
+
+:root.dark {
+    color-scheme: dark;
+
+    --app-bg: #101522;
+    --surface: #192233;
+    --surface-secondary: #202c40;
+    --text-primary: #edf2fc;
+    --text-secondary: #b0bdd1;
+    --text-muted: #8795aa;
+    --border-color: #2c394e;
+    --hover-bg: #26344a;
+    --primary: #83a2ff;
+    --primary-soft: #263657;
+    --input-bg: #202c40;
+    --shadow: 0 4px 18px rgba(0, 0, 0, 0.18);
+}
+
+/* ------------------------------
+   GLOBAL RESET
+------------------------------ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    background: var(--app-bg);
+    color: var(--text-primary);
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: not-allowed;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+#root {
+    min-height: 100vh;
+}
+
+/* ------------------------------
+   COMMON PAGE STYLES
+------------------------------ */
+
+.page-content {
+    padding: 28px;
+}
+
+.page-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.page-subtitle {
+    margin-top: 8px;
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.page-loading {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-primary);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* ------------------------------
+   SHARED DARK MODE OVERRIDES
+------------------------------ */
+
+.dark body {
+    background: var(--app-bg);
+    color: var(--text-primary);
+}
+
+.dark .page-title,
+.dark h1,
+.dark h2,
+.dark h3,
+.dark h4 {
+    color: var(--text-primary);
+}
+
+.dark input,
+.dark select,
+.dark textarea {
+    background-color: var(--input-bg);
+    color: var(--text-primary);
+    border-color: var(--border-color);
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+    color: var(--text-muted);
+}
+
+.dark table {
+    color: var(--text-primary);
+}
+
+.dark th {
+    color: var(--text-secondary);
+}
+
+.dark td {
+    border-color: var(--border-color);
+}
+
+.dark .card,
+.dark .dashboard-card,
+.dark .summary-card,
+.dark .chart-card,
+.dark .stat-card {
+    background-color: var(--surface);
+    color: var(--text-primary);
+    border-color: var(--border-color);
+    box-shadow: var(--shadow);
+}
+
+/* ------------------------------
+   MOBILE
+------------------------------ */
+
+@media (max-width: 768px) {
+    .page-content {
+        padding: 18px;
+    }
+
+    .page-title {
+        font-size: 23px;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-content {
+        padding: 14px;
+    }
+
+    .page-title {
+        font-size: 21px;
+    }
+
+    .page-subtitle {
+        font-size: 13px;
+    }
+}

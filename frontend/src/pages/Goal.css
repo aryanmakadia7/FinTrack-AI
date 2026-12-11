@@ -1,0 +1,239 @@
+
+.goals-page {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    color: var(--text-primary);
+}
+
+.goals-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.goal-add-button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 17px;
+    background: #4169e1;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.goals-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--text-primary);
+}
+
+.goals-toolbar h3 {
+    font-size: 16px;
+    color: var(--text-primary);
+}
+
+.goal-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.goal-card {
+    background: var(--surface);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 13px;
+    padding: 22px;
+    box-shadow: var(--shadow);
+}
+
+.goal-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.goal-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: var(--primary-soft);
+    color: var(--primary);
+}
+
+.goal-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.goal-actions button {
+    display: flex;
+    padding: 7px;
+    border: none;
+    background: transparent;
+    color: var(--text-secondary);
+    cursor: pointer;
+}
+
+.goal-actions button:last-child {
+    color: #e05252;
+}
+
+.goal-card h3 {
+    margin-top: 18px;
+    font-size: 16px;
+    color: var(--text-primary);
+}
+
+.goal-date {
+    margin-top: 6px;
+    font-size: 11px;
+    color: var(--text-muted);
+}
+
+.goal-amounts {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.goal-amounts div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.goal-amounts span {
+    color: var(--text-muted);
+    font-size: 11px;
+}
+
+.goal-amounts strong {
+    font-size: 14px;
+    color: var(--text-primary);
+}
+
+.goal-progress-track {
+    height: 8px;
+    width: 100%;
+    background: var(--surface-secondary);
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 22px;
+}
+
+.goal-progress-fill {
+    height: 100%;
+    background: #8b5bd6;
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+.goal-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 12px;
+    font-size: 11px;
+    color: var(--text-muted);
+}
+
+.goal-footer strong {
+    color: var(--primary);
+    text-align: right;
+}
+
+.goal-empty {
+    padding: 55px 20px;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 13px;
+}
+
+.goal-empty h3 {
+    margin: 12px 0 8px;
+    color: var(--text-primary);
+    font-size: 16px;
+}
+
+.goal-empty p {
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+.goal-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    color: var(--text-primary);
+}
+
+.goal-form h3,
+.goal-form .form-error,
+.goal-form .form-actions {
+    grid-column: 1 / -1;
+}
+
+.goal-form h3 {
+    font-size: 17px;
+    color: var(--text-primary);
+}
+
+.goal-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: var(--text-secondary);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.goal-form input {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    outline: none;
+    background: var(--input-bg);
+    color: var(--text-primary);
+    box-sizing: border-box;
+}
+
+.goal-form input:focus {
+    border-color: var(--primary);
+}
+
+@media (max-width: 1000px) {
+    .goal-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    .goals-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .goal-grid,
+    .goal-form {
+        grid-template-columns: 1fr;
+    }
+
+    .goal-form h3,
+    .goal-form .form-error,
+    .goal-form .form-actions {
+        grid-column: auto;
+    }
+}

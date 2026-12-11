@@ -1,0 +1,116 @@
+
+.ml-insights-page {
+    padding-bottom: 40px;
+    color: var(--text-primary, #1e293b);
+}
+
+.ml-heading {
+    margin-bottom: 28px;
+    color: var(--text-primary, #1e293b);
+}
+
+.ml-features-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.ml-feature-card {
+    min-width: 0;
+    padding: 24px;
+    background: var(--surface, #ffffff);
+    color: var(--text-primary, #1e293b);
+    border: 1px solid var(--border-color, #e5e7eb);
+    border-radius: 14px;
+    box-shadow: var(--shadow, none);
+}
+
+.ml-feature-card h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: var(--text-primary, #1e293b);
+}
+
+.ml-feature-card > p {
+    color: var(--text-secondary, #64748b);
+    line-height: 1.6;
+}
+
+.ml-feature-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.ml-feature-card input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1px solid var(--border-color, #d1d5db);
+    border-radius: 8px;
+    background: var(--input-bg, #ffffff);
+    color: var(--text-primary, #1e293b);
+    font: inherit;
+}
+
+.ml-feature-card input:focus {
+    outline: none;
+    border-color: var(--primary, #6366f1);
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+.ml-feature-card input::placeholder {
+    color: var(--text-muted, #94a3b8);
+}
+
+.ml-feature-card button {
+    align-self: flex-start;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 8px;
+    background: var(--primary, #6366f1);
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.ml-feature-card button:hover:not(:disabled) {
+    opacity: 0.9;
+}
+
+.ml-feature-card button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.ml-result {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 9px;
+    background: var(--surface-secondary, #f1f5f9);
+    border: 1px solid var(--border-color, #e5e7eb);
+    color: var(--text-primary, #1e293b);
+}
+
+.ml-result p {
+    margin-bottom: 0;
+    color: var(--text-secondary, #64748b);
+}
+
+@media (max-width: 800px) {
+    .ml-features-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .ml-feature-card {
+        padding: 18px;
+    }
+
+    .ml-feature-card button {
+        width: 100%;
+    }
+}

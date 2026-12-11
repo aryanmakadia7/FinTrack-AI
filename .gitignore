@@ -1,0 +1,63 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Python testing and type checking
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Application logs
+logs/
+*.log
+
+# Generated ML models
+ml/models/*.joblib
+ml/models/*.pkl
+
+# Node.js dependencies
+node_modules/
+
+# Frontend build output
+dist/
+build/
+
+# Vite cache
+.vite/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+error.txt
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Database backups
+*.dump
+*.bak.sql

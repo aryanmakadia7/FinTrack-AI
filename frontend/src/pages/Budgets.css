@@ -1,0 +1,259 @@
+
+.budgets-page {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    color: var(--text-primary);
+}
+
+.budgets-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.budget-add-button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 17px;
+    background: #4169e1;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.budgets-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--text-primary);
+}
+
+.budgets-toolbar h3 {
+    font-size: 16px;
+    color: var(--text-primary);
+}
+
+.budget-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.budget-card {
+    background: var(--surface);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 13px;
+    padding: 22px;
+    box-shadow: var(--shadow);
+}
+
+.budget-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.budget-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    background: var(--primary-soft);
+    color: var(--primary);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.budget-delete {
+    border: none;
+    background: transparent;
+    color: #e05252;
+    padding: 7px;
+    cursor: pointer;
+}
+
+.budget-card h3 {
+    margin-top: 17px;
+    font-size: 15px;
+    color: var(--text-primary);
+}
+
+.budget-period {
+    margin-top: 5px;
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.budget-amounts {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.budget-amounts div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.budget-amounts span {
+    color: var(--text-muted);
+    font-size: 11px;
+}
+
+.budget-amounts strong {
+    font-size: 14px;
+    color: var(--text-primary);
+}
+
+.budget-progress-track {
+    width: 100%;
+    height: 8px;
+    margin-top: 22px;
+    background: var(--surface-secondary);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.budget-progress-fill {
+    height: 100%;
+    background: #4169e1;
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+.budget-progress-fill.over-budget {
+    background: #e05252;
+}
+
+.budget-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 12px;
+    font-size: 11px;
+    color: var(--text-muted);
+}
+
+.budget-footer strong {
+    color: #16a36a;
+    text-align: right;
+}
+
+.budget-footer strong.over-budget-text {
+    color: #e05252;
+}
+
+.budget-empty {
+    padding: 55px 20px;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 13px;
+}
+
+.budget-empty h3 {
+    color: var(--text-primary);
+    font-size: 16px;
+    margin-bottom: 9px;
+}
+
+/* Budget form layout */
+.budget-form {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    color: var(--text-primary);
+}
+
+.budget-form .budget-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    width: 100%;
+    max-width: 100%;
+    margin: 22px 0;
+    box-sizing: border-box;
+}
+
+.budget-form .budget-form-field {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 9px;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    color: var(--text-secondary);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.budget-form .budget-form-field input,
+.budget-form .budget-form-field select {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    min-height: 46px;
+    padding: 10px 13px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background: var(--input-bg);
+    color: var(--text-primary);
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.budget-form .budget-form-field input:focus,
+.budget-form .budget-form-field select:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+}
+
+.budget-form .form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 22px;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 1050px) {
+    .budget-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    .budgets-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .budget-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 1200px) {
+    .budget-form .budget-form-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .budget-form .budget-form-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+}
